@@ -5295,5 +5295,22 @@ window.CATALOG_GAMES = [
     images: [],
     knownIssues: "Standalone v0.2.0 kit on the shared setup route; Windows x64 setup and gameplay were tested with this package, Linux and macOS were not played. After setup from .chd files the launcher's disc selector can show Disc 2 as failing verification; changing discs from the F1 menu works. Let the first session run a minute or two, or later starts can freeze in the intro (fix: delete build-release/cache). Netplay is not qualified. Memory cards and settings from v0.1.x kits are not carried over.",
     enhancements: "Native 16:9 widescreen, direct mouse camera and PGXP as options; two-player local play."
+  },
+  {
+    slug: "pro-pinball-big-race",
+    title: "Pro Pinball: Big Race USA",
+    region: "USA",
+    serial: "SLUS-01260",
+    bios: "SCPH-1001",
+    players: 1,
+    playersLabel: "1 player configured",
+    discs: 1,
+    repository: "https://github.com/alexbeavs-ps1-ports/pro-pinball-big-race-recomp",
+    windows: "https://github.com/alexbeavs-ps1-ports/pro-pinball-big-race-recomp/releases/download/v0.1.0/pro-pinball-big-race-0.1.0-windows-x64.zip",
+    linux: "https://github.com/alexbeavs-ps1-ports/pro-pinball-big-race-recomp/releases/download/v0.1.0/pro-pinball-big-race-0.1.0-linux-x64.zip",
+    macosArm64: "https://github.com/alexbeavs-ps1-ports/pro-pinball-big-race-recomp/releases/download/v0.1.0/pro-pinball-big-race-0.1.0-macos-arm64.zip",
+    macosX64: "https://github.com/alexbeavs-ps1-ports/pro-pinball-big-race-recomp/releases/download/v0.1.0/pro-pinball-big-race-0.1.0-macos-x64.zip",
+    images: [],
+    knownIssues: "Wave 5 first release on psxrecomp pin J 0.1.10. The Windows x64 and Linux x64 packages were set up headless from a real disc and BIOS and booted for 60 seconds without a crash (a boot check, not a play test); the macOS packages were not started. Held back from Wave 5 on pin I, where the OpenGL renderer showed a black screen; pin J fixes it. Use the complete matching Redump CUE/BIN set (or a CHD of it) and your own SCPH-1001 BIOS. The macOS setup program needs Homebrew libraries (openssl, freetype, harfbuzz); Linux and macOS setup need Python 3.10 or newer."
   }
 ];
