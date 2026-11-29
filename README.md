@@ -68,8 +68,7 @@ setup packages.
 These kits need the matching complete Redump CUE/BIN disc set (a CHD of the same
 dump is accepted) and your own BIOS dump for the disc's region: SCPH-1001 for USA
 discs, SCPH-5552 for European discs, or SCPH-5500 for Japanese discs. Each
-package also contains OpenBIOS, a free replacement BIOS; setup still asks for
-your own. Two titles are fan translations of Japanese discs and say so in their
+package contains no BIOS, OpenBIOS included; setup asks for your own. Two titles are fan translations of Japanese discs and say so in their
 names.
 
 1. Extract the complete ZIP for your system into a writable folder.
