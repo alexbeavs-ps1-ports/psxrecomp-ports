@@ -92,7 +92,7 @@ new release; the catalog links point at those releases.
 These kits need the matching complete Redump CUE/BIN disc set (a CHD of the same
 dump is accepted) and your own BIOS dump for the disc's region: SCPH-1001 for USA
 discs or SCPH-5552 for European discs, with the SHA-256 values listed under
-Wave 4. Each package also contains OpenBIOS; setup still asks for your own BIOS.
+Wave 4. No package contains OpenBIOS or any other BIOS; setup asks for your own.
 
 1. Extract the complete ZIP for your system into a writable folder.
 2. Start the title's setup program (`.exe` on Windows).
